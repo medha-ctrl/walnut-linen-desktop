@@ -1,0 +1,18 @@
+{
+  "KPlugin": {
+    "Name": "Pixel Succulent",
+    "Id": "org.medha.pixelsucculent",
+    "Description": "A top-down pixel succulent that responds to CPU and RAM pressure.",
+    "Icon": "utilities-system-monitor",
+    "Category": "System Information",
+    "Version": "1.0.0",
+    "License": "MIT",
+    "Authors": [
+      {
+        "Name": "Medha's Desktop"
+      }
+    ]
+  },
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

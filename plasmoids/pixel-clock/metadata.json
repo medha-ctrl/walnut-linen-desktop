@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Id": "com.user.pixelclock",
+        "Name": "Pixel Table Clock",
+        "Description": "Pixel-art desk clock that matches a cozy pixel wallpaper",
+        "Version": "1.0",
+        "Category": "Date and Time",
+        "Authors": [{ "Name": "Walnut & Linen desktop" }],
+        "License": "MIT",
+        "EnabledByDefault": true
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

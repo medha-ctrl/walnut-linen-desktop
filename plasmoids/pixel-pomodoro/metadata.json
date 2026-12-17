@@ -1,0 +1,5 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": { "Id": "com.pixeldesk.pomodoro", "Name": "Pixel Pomodoro", "Icon": "chronometer", "Version": "1.0" },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

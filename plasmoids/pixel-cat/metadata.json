@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPlugin": {
+    "Id": "local.pixelcat",
+    "Name": "Pixel Cat",
+    "Description": "A pixel cat that lives on your panel",
+    "Icon": "face-smile",
+    "Category": "Fun and Games",
+    "Version": "1.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPlugin": {
+    "Id": "local.pixelrecord",
+    "Name": "Pixel Record Player",
+    "Description": "A pixel record player for Spotify",
+    "Icon": "media-optical-audio",
+    "Category": "Multimedia",
+    "Version": "1.0"
+  }
+}

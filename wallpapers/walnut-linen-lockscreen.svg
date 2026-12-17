@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1200" viewBox="0 0 1920 1200" shape-rendering="crispEdges">
+  <title>Walnut and Linen Pixel Heart Lock Screen</title>
+  <desc>A minimal walnut-brown background with a small cream pixel heart in the lower centre, leaving room for lock-screen controls.</desc>
+  <rect width="1920" height="1200" fill="#76523F"/>
+  <g id="pixel-heart">
+    <rect x="906" y="828" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="918" y="828" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="828" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="828" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="828" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1002" y="828" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="894" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="906" y="840" width="12" height="12" fill="#F3E2C8"/>
+    <rect x="918" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1002" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1014" y="840" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="882" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="894" y="852" width="12" height="12" fill="#F3E2C8"/>
+    <rect x="906" y="852" width="12" height="12" fill="#F3E2C8"/>
+    <rect x="918" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1002" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1014" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1026" y="852" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="882" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="894" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="906" y="864" width="12" height="12" fill="#F3E2C8"/>
+    <rect x="918" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1002" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1014" y="864" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1026" y="864" width="12" height="12" fill="#C5A180"/>
+    <rect x="894" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="906" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="918" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1002" y="876" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1014" y="876" width="12" height="12" fill="#C5A180"/>
+    <rect x="906" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="918" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="888" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="1002" y="888" width="12" height="12" fill="#C5A180"/>
+    <rect x="918" y="900" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="930" y="900" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="900" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="900" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="900" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="900" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="990" y="900" width="12" height="12" fill="#C5A180"/>
+    <rect x="930" y="912" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="942" y="912" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="912" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="912" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="978" y="912" width="12" height="12" fill="#C5A180"/>
+    <rect x="942" y="924" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="954" y="924" width="12" height="12" fill="#E8D1AE"/>
+    <rect x="966" y="924" width="12" height="12" fill="#C5A180"/>
+    <rect x="954" y="936" width="12" height="12" fill="#C5A180"/>
+  </g>
+</svg>

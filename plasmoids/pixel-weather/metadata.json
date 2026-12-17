@@ -1,0 +1,5 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": { "Id": "com.pixeldesk.weather", "Name": "Pixel Weather", "Icon": "weather-clouds", "Version": "1.0" },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

@@ -22,7 +22,7 @@ Made and used on Debian with KDE Plasma 6. It has not been tested on other distr
 ## Install
 
 ```bash
-git clone https://github.com/<you>/walnut-linen-desktop.git
+git clone https://github.com/medha-ctrl/walnut-linen-desktop.git
 cd walnut-linen-desktop
 ./install.sh
 ```
